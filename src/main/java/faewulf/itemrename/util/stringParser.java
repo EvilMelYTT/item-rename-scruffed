@@ -16,7 +16,7 @@ public class stringParser {
 
     public static Component stringToText(String str) {
 
-        MutableComponent parsedText = Component.empty();
+        MutableComponent parsedText = Component.empty().withStyle(style -> style.withItalic(false));
 
         //Pattern pattern = Pattern.compile("&([0123456789abcdefklmnorABCDEFKLMNOR])|&#(?:[0-9a-fA-F]{3}){1,2}");
         Pattern pattern = Pattern.compile("&([0123456789abcdefklmnorABCDEFKLMNOR]|#(?:[0-9a-fA-F]{3}){1,2})");
@@ -38,7 +38,8 @@ public class stringParser {
         else
             styles.add(" ");
 
-        str = str.replaceAll("&o", "");
+        // REMOVED: str = str.replaceAll("&o", "");
+        // This line was preventing &o italic formatting from working
 
         Matcher matcher = pattern.matcher(str);
         //matching format code "&+"

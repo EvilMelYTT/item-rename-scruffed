@@ -13,7 +13,7 @@ import java.util.regex.Pattern;
 public class stringParser {
     public static Text stringToText(String str) {
 
-        MutableText parsedText = Text.empty();
+        MutableText parsedText = Text.empty().styled(style -> style.withItalic(false));
 
         Pattern pattern = Pattern.compile("&([0123456789abcdefklmnorABCDEFKLMNOR])");
         Matcher matcher = pattern.matcher(str);

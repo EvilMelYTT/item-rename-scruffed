@@ -1,7 +1,8 @@
-# Item Rename Mod
+# Item Rename Mod Scruffed
 
 ## Description
 
+(note, I changed literally nothing else about the readme because I'm lowkey chill like that)
 The Item Rename mod for Fabric Modloader allows players to edit various properties of items in the game, such as their
 name, lore, and enchantment glow. With support for color and formatting, you can personalize your items like a piece of
 cake.
